@@ -38,6 +38,11 @@ Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner sha
 Map mods usually replace the overlay of the map, removing that "folded paper" style for something else. Cool Map mod is one of the oldest ones, not that age changes anything about it. It also changes some fonts, by the way.
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ## Mish Mash Map Mod
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/DZTR1qPw/MMMM-Framed.png"></div>
