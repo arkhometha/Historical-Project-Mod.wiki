@@ -1,4 +1,3 @@
-# Cosmetic Minimods
 _Images speak louder than words._
 
 You can always assume these are compatible with the latest HPM version. Square Frame mods are compatible with map mods, so you can use both together. None of these should change your checksum, though AFP might.
