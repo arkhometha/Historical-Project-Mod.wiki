@@ -7,8 +7,9 @@ You can always assume these are compatible with the latest HPM version. Square F
 ## Big Square Frame
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/gkqYBH08/Big-Square-Frame.png"></div>
 
-* Version: V9
-* Author: Anon
+* **Version:** V9
+* **Author:** Anon
+* **Compatibility:** Any Version
 * [Download](http://www.mediafire.com/download/yke5hqiakv9fmn4/)
 * [Gallery](https://postimg.cc/gallery/1i6a4n8w0/)
 
@@ -17,8 +18,9 @@ Big Square Frames is a mod with a simple objective: make the round frames from V
 ## Square Shaded Flag Frame
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src=https://i.postimg.cc/XJG5wz4w/Square-Shaded-Flag-Frame.png"></div>
 
-* Version: V1
-* Author: Anon
+* **Version:** V1
+* **Author:** Anon
+* **Compatibility:** Any Version
 * [Download](https://www.mediafire.com/file/ouy5oqwn2qg0u58/)
 * Gallery
 
@@ -27,8 +29,9 @@ Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner sha
 ## Cool Map Mod
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/vHFXTQXG/coolmapmod-framed.png"></div>
 
-* Version: V3 (HPM Fixed)
-* Author: Anon
+* **Version:** V3 (HPM Fixed)
+* **Author:** Anon
+* **Compatibility:** Any Version
 * [Download](https://mega.nz/#!XVYTwAKS!uYHtEbUElYtZZfGCNaoQOowGoWnr8GmKX6s8X8CDFQc)
 * [Gallery](https://postimg.cc/gallery/30tfs8j96/)
 
@@ -46,8 +49,9 @@ Map mods usually replace the overlay of the map, removing that "folded paper" st
 ## Mish Mash Map Mod
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/DZTR1qPw/MMMM-Framed.png"></div>
 
-* Version: ? (HPM Fixed)
-* Author: Anon
+* **Version:** ? (HPM Fixed)
+* **Author:** Anon
+* **Compatibility:** Any Version
 * [Download](https://mega.nz/#!DJJ1jYBZ!mS-CG8mV5DfcNOS3YOEN0rXdLNdZDxenf7NWjYLzVlw)
 * [Gallery](https://postimg.cc/gallery/jxavoz96/)
 
@@ -61,11 +65,32 @@ It also changes some fonts, by the way.
 <br>
 <br>
 
+## Country Colors Minimod
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/WzVLPtpt/country-colors-minimod.png"></div>
+
+* **Version:** V2 (HPM Fixed)
+* **Author:** Anon
+* **Compatibility:** v0.4.5 onwards
+* [Download](https://mega.nz/#!nUhi1ADA!1yhnD_5e4YbId0pPD0dj9taWM6-2i2z7mlINwRZpyrc)
+
+The country colors minimod changes the colors of several counties and makes several countries change colors as they change government. You can always delete the countries you don't like to get their colors back to vanilla.
+
+_This mod will change your checksum._
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ## Alternative Flag Pack (AFP)
 ![That's a lot of flags.](http://i.imgur.com/abrtVhc.png)
 
-* Version: V10
-* Author: AFPG
+* **Version:** V10
+* **Author:** AFPG
+* **Compatibility:** Any Version
 * [Pastebin and download](https://pastebin.com/PRQH8vcV)
 
 Most of the flags in the AFP are already in HPM, with the exception of a few. Still, it's a tremendous work of love and, if you want to check them all out, it doesn't hurt to go to his pastebin.
