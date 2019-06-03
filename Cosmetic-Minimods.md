@@ -21,7 +21,7 @@ Big Square Frames is a mod with a simple objective: make the round frames from V
 * Version: V1
 * Author: Anon
 * [Download](https://www.mediafire.com/file/ouy5oqwn2qg0u58/)
-* [Gallery]()
+* Gallery
 
 Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes and fixes to the production tab flags).
 
