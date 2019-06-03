@@ -73,7 +73,7 @@ It also changes some fonts, by the way.
 * **Compatibility:** v0.4.5 onwards
 * [Download](https://mega.nz/#!nUhi1ADA!1yhnD_5e4YbId0pPD0dj9taWM6-2i2z7mlINwRZpyrc)
 
-The country colors minimod changes the colors of several counties and makes several countries change colors as they change government. You can always delete the countries you don't like to get their colors back to vanilla.
+The country colors minimod changes the colors of several countries and makes several countries change colors as they change government. You can always delete the countries you don't like to get their colors back to vanilla HPM.
 
 _This mod will change your checksum._
 <br>
