@@ -63,6 +63,25 @@ It also changes some fonts, by the way.
 <br>
 <br>
 
+## RDS Map Mod
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/fy3DfCjX/RDS-Map-project.png"></div>
+
+* **Version:** 1.08 (HPM Fixed)
+* **Author:** RenatoDS, HPM version by several people
+* **Compatibility:** v0.4.5
+* [Download](https://mega.nz/#!edo0zaoI!h7OBbj66EbM_mh1rydgIu3BiCo-6ntVa5AzMSn8h6Rg)
+* [Gallery](https://postimg.cc/gallery/1wogs8qgq/)
+
+Originally made by RenatoDS, this version is an adaptation for HPM since Jan Mayen doesn't exist anymore (as well as due to several other changes). Balance is different, but you can't build railroads on deserts anymore. This version shouldn't have any ghost lakes. The assorted map changes makes the map like the picture in this article, and it should work even without RDS.
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ## Country Colors Minimod
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/WzVLPtpt/country-colors-minimod.png"></div>
 
