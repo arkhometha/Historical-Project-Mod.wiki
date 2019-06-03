@@ -2,7 +2,7 @@ _Images speak louder than words._
 
 You can always assume these are compatible with the latest HPM version. Square Frame mods are compatible with map mods, so you can use both together. None of these should change your checksum, though AFP might.
 
-"Fixed" versions were updates I made to, well, fix wrong stuff. I'm not the creator of these mods, nor a regular maintainer, so don't expect these with any frequency.
+"Fixed" versions are updates I made to, well, fix stuff. I'm not the creator of these mods, nor a regular maintainer, so don't expect these with any frequency.
 
 ## Big Square Frame
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/gkqYBH08/Big-Square-Frame.png"></div>
