@@ -1,65 +1,73 @@
 # Cosmetic Minimods
 _Images speak louder than words._
 
-You can always assume these are compatible with the latest HPM version.
+You can always assume these are compatible with the latest HPM version. Square Frame mods are compatible with map mods, so you can use both together. None of these should change your checksum, though AFP might.
+
+"Fixed" versions were updates I made to eliminate non-existing lakes, because of recent map changes.
 
 ## Big Square Frame
-<img align="right" src="https://i.postimg.cc/hP2Nvt1Z/Big-flag-frames-small.png">
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/gkqYBH08/Big-Square-Frame.png"></div>
 
 * Version: V9
 * Author: Anon
+* [Download](http://www.mediafire.com/download/yke5hqiakv9fmn4/)
+* [Gallery](https://postimg.cc/gallery/1i6a4n8w0/)
 
 Big Square Frames is a mod with a simple objective: make the round frames from Victoria 2 big and square. Almost all of them end up square - just the ones in the "Show Great Powers" diplomatic tab that are still round.
 
-You can download it [here](http://www.mediafire.com/download/yke5hqiakv9fmn4/).
-
-You can see more examples [here](https://postimg.cc/gallery/1i6a4n8w0/).
-
-***
-**UNDER CONSTRUCTION**
-
 ## Square Shaded Flag Frame
-<img align="right" src="">
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src=https://i.postimg.cc/XJG5wz4w/Square-Shaded-Flag-Frame.png"></div>
 
 * Version: V2
-* Author: Another Anon
+* Author: Anon
+* [Download](https://www.mediafire.com/file/ouy5oqwn2qg0u58/)
+* [Gallery]()
 
-Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes, as far as I know).
-
-You can download it [here]().
-
-You can see more examples [here]().
+Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes and fixes to the production tab flags).
 
 ## Cool Map Mod
-<img align="right" src="">
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/vHFXTQXG/coolmapmod-framed.png"></div>
 
-* Version: V2
-* Author: Another Anon
+* Version: V3 (HPM Fixed)
+* Author: Anon
+* [Download](https://mega.nz/#!XVYTwAKS!uYHtEbUElYtZZfGCNaoQOowGoWnr8GmKX6s8X8CDFQc)
+* [Gallery](https://postimg.cc/gallery/30tfs8j96/)
 
-Map Overlay
-You can download it [here]().
-
-You can see more examples [here]().
-
-## Square Shaded Flag Frame
-<img align="right" src="">
-
-* Version: V2
-* Author: Another Anon
-
-Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes, as far as I know).
-
-You can download it [here]().
-
-You can see more examples [here]().
+Map mods usually replace the overlay of the map, removing that "folded paper" style for something else. Cool Map mod is one of the oldest ones, not that age changes anything about it. It also changes some fonts, by the way.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ## Mish Mash Map Mod
-<img align="right" src="">
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/DZTR1qPw/MMMM-Framed.png"></div>
 
-* Version: V2
-* Author: Another Anon
+* Version: ? (HPM Fixed)
+* Author: Anon
+* [Download](https://mega.nz/#!DJJ1jYBZ!mS-CG8mV5DfcNOS3YOEN0rXdLNdZDxenf7NWjYLzVlw)
+* [Gallery](https://postimg.cc/gallery/jxavoz96/)
 
-Map Overlay
-You can download it [here]().
+Another map mod, this time with several options for overlays and intensities. The download has 6 options for you to pick from - the gallery includes the examples images that come with the compressed files. Keep in mind that you need to move the .mod file and folder from the option you like to your Victoria 2/mod folder.
+It also changes some fonts, by the way.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-You can see more examples [here]().
+## Alternative Flag Pack (AFP)
+![That's a lot of flags.](http://i.imgur.com/abrtVhc.png)
+
+* Version: V10
+* Author: AFPG
+* [Pastebin and download](https://pastebin.com/PRQH8vcV)
+
+Most of the flags in the AFP are already in HPM, with the exception of a few. Still, it's a tremendous work of love and, if you want to check them all out, it doesn't hurt to go to his pastebin.
