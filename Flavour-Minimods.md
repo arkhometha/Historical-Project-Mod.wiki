@@ -18,6 +18,8 @@ _Accuracy and literacy of pops not guaranteed to be on par with latest HPM versi
 * **Compatibility:** v0.4.5
 * [Pastebin](https://pastebin.com/Hs1pxL3a)
 
-From the pastebin: _Here is something fun I made for my overhaul mod and ported to HPM with some extra content. Why choose Palestine all the time when there were other possibilities for a Jewish homeland throughout history? Do you want to make the Madagascar Plan reality? Or perhaps prove that the Andinia Plan wasn't just a conspiracy theory? Well this is your chance! Some locations such as the Jewish Autonomous Oblast and Kimberley aren't an option, mainly because those would be OPMs. Have fun!_
+From the pastebin:
+
+_Here is something fun I made for my overhaul mod and ported to HPM with some extra content. Why choose Palestine all the time when there were other possibilities for a Jewish homeland throughout history? Do you want to make the Madagascar Plan reality? Or perhaps prove that the Andinia Plan wasn't just a conspiracy theory? Well this is your chance! Some locations such as the Jewish Autonomous Oblast and Kimberley aren't an option, mainly because those would be OPMs. Have fun!_
 
 ## France Minimod
