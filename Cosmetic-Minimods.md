@@ -42,7 +42,6 @@ Map mods usually replace the overlay of the map, removing that "folded paper" st
 <br>
 <br>
 <br>
-<br>
 
 ## Mish Mash Map Mod
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/DZTR1qPw/MMMM-Framed.png"></div>
