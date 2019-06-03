@@ -83,6 +83,28 @@ _This mod will change your checksum._
 <br>
 <br>
 
+## Improved Names HPM
+<div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/FHPg362K/INHPM.png"></div>
+
+* **Version:** v0.4 (.mod file fix)
+* **Author:** INHPM
+* **Compatibility:** Any Version
+* [Download](https://mega.nz/#!qEgHVKpA!GZFR5oqklujeOjy-XFCrRdJ3wGsBLX46olugvnjeanM)
+* [Pastebin](https://pastebin.com/0HnVShRu)
+
+A HPM minimod that improves the government names of countries (giving different names for specific government types).
+
+_Do not download this mod using the pastebin link, it's outdated._
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ## Alternative Flag Pack (AFP)
 ![That's a lot of flags.](http://i.imgur.com/abrtVhc.png)
 
