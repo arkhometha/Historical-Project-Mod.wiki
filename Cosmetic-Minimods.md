@@ -18,13 +18,13 @@ Big Square Frames is a mod with a simple objective: make the round frames from V
 ## Square Shaded Flag Frame
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src=https://i.postimg.cc/XJG5wz4w/Square-Shaded-Flag-Frame.png"></div>
 
-* **Version:** V1
+* **Version:** V3 (HPM Fixed)
 * **Author:** Anon
 * **Compatibility:** Any Version
-* [Download](https://www.mediafire.com/file/ouy5oqwn2qg0u58/)
-* Gallery
+* [Download](https://mega.nz/#!7MJyGYKI!64Zi3dCDxVfPJTyvbtaXtSlWmwu5Z1z4ViGdyI74Nuk)
+* [Gallery](https://postimg.cc/gallery/v4c5dbp6/)
 
-Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes and fixes to the production tab flags).
+Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes and fixes to the production tab flags). I also fixed glitches that the mod inherited from Big Square Frames, such as province view overlap and other graphical artefacts.
 
 ## Cool Map Mod
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/vHFXTQXG/coolmapmod-framed.png"></div>
