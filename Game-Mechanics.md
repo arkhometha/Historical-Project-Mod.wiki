@@ -35,12 +35,12 @@ If the player has the money, the game will take as much as necessary and the amo
 
 # Slavery Changes
 
+# Serfdom
+
 # New Reforms
 
 # Colonization and Colony Organization
 **The Congo Conference**
-
-# New Pop Types
 
 # Pop Manipulation
 
