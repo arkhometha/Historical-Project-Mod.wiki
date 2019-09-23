@@ -49,3 +49,5 @@ If the player has the money, the game will take as much as necessary and the amo
 # Bankruptcy and Seizing the Canals
 
 # Monuments and their destruction
+
+# Rebels
