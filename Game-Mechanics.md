@@ -31,6 +31,8 @@ If the player has the money, the game will take as much as necessary and the amo
 
 # New Party Policies
 
+# Swiss Neutrality
+
 # Casus Belli
 
 # Slavery Changes
