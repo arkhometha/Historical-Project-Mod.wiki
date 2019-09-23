@@ -2,7 +2,7 @@ The [Victoria 2 manual](https://steamcdn-a.akamaihd.net/steam/apps/42960/manuals
 ***
 # The Debt System
 
-In Victoria 2, the AI is quite reluctant to save money. Unless the country is making a ton of profit, the AI spends all its money, frequently going into debt. This isn't generally a problem, as countries accruing debt is nothing new, but a bug in the game means that if there's an event that takes money from them and they do not have enough money to cover that expense, they immediately go bankrupt, which comes with dire consequences. You can deal with that by simply making the AI avoid taking options that take money if they do not have that amount, but due to the aforementioned propensity to avoid saving money, they end up being excluded of a _lot_ of things, often important things like building the Suez Canal.
+In Victoria 2, the AI is quite reluctant to save money. Unless the country is making a ton of profit, the AI spends all its money, frequently going into debt. This isn't generally a problem, as countries accruing debt is nothing new, but a bug in the game means that if there's an event where they lose money and they do not have enough money to cover that expense, they immediately go bankrupt, which comes with dire consequences. That could be dealt with by making the AI avoid choosing options where they lose money if they do not have the necessary amount, but due to the aforementioned propensity to avoid saving money, they end up being excluded of a _lot_ of things, often important things like building the Suez Canal.
 
 HPM's debt system fixes that problem. Every time the AI needs to spend money, it contracts a "debt" **_if_** they do not have enough money to pay it upfront. This debt is paid automatically by the AI as it earns money, in installments, and there is no interest applied to it. The debt system also applies to goods, so the AI can owe things such as artillery or steam convoys.
 
@@ -13,3 +13,17 @@ Since I try to avoid giving the AI an advantage over the player, the debt system
 If the player has the money, the game will take as much as necessary and the amount will be shown in the tooltip. If the player doesn't have the money, no amount will be shown in the tooltip and the player will enter the debt system. With the goal of reducing event spam, payments made by the player will be processed by the AI, **_automatically and without warning_**, as money becomes available. From the player's perspective, their savings will vanish little by little until the debt is paid. **Keep that in mind when incurring debt**.
 
 # Treaty Ports
+
+# Commissioning Warships
+
+# Dismantling Nations
+
+# Coring System
+
+# Government Differences
+**Theocracies**
+
+# Constitutional Crisis
+
+# Colonization and Colony Organization
+**The Congo Conference**
