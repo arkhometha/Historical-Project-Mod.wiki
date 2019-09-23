@@ -6,7 +6,7 @@ In Victoria 2, the AI is quite reluctant to save money. Unless the country is ma
 
 HPM's debt system fixes that problem. Every time the AI needs to spend money, it contracts a "debt" **_if_** they do not have enough money to pay it upfront. This debt is paid automatically by the AI as it earns money, in installments, and there is no interest applied to it. The debt system also applies to goods, so the AI can owe things such as artillery or steam convoys.
 
-Since I try to avoid giving the AI an advantage over the player, the debt system is also available for the player. Decisions or event options that require the player's money will show, in **_red_**, a message saying **"Pay or owe _n_ £"**. 
+Since I try to avoid giving the AI an exclusive advantage, the debt system is also available for the player. Decisions or event options that require the player's money will show, in **_red_**, a message saying **"Pay or owe _n_ £"**. 
 
 ![Debt system example. If you see the read, you will owe something if you do not have enough money to pay it.](https://user-images.githubusercontent.com/10909718/65417658-d82e8280-ddfa-11e9-8689-1e33d79f3bd9.png)
 
