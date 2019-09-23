@@ -43,3 +43,5 @@ If the player has the money, the game will take as much as necessary and the amo
 # New Pop Types
 
 # Pop Manipulation
+
+# Economy and RGO Changes
