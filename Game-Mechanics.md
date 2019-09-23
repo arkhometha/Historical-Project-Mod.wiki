@@ -23,7 +23,9 @@ If the player has the money, the game will take as much as necessary and the amo
 # Government Changes
 **Theocracies**
 
-** Constitutional Crisis **
+**Constitutional Crisis**
+
+# Casus Belli
 
 # Colonization and Colony Organization
 **The Congo Conference**
