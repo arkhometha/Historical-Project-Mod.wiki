@@ -1,4 +1,4 @@
-The [Victoria 2 manual](https://steamcdn-a.akamaihd.net/steam/apps/42960/manuals/Victoria2_onlinemanual_English_USA.pdf?t=1568016704) is quite outdated. This is not meant to replace it, nor it is meant to be an exhaustive list of the game mechanics. This page is meant to explain new mechanics introduced in HPM and changes to existing vanilla or inherited NNM mechanics, in no particular order. **This page is under construction**.
+The [Victoria 2 manual](https://steamcdn-a.akamaihd.net/steam/apps/42960/manuals/Victoria2_onlinemanual_English_USA.pdf?t=1568016704) is quite outdated. This is not meant to replace it, nor it is meant to be an exhaustive list of the game mechanics. This page is meant to explain new mechanics introduced in HPM and changes to existing vanilla or inherited NNM mechanics, in no particular order. It's also not meant to be an exhaustive list of all the changes, but aims to highlight the important ones. **This page is under construction**.
 ***
 # The Debt System
 
