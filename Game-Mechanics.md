@@ -25,11 +25,17 @@ If the player has the money, the game will take as much as necessary and the amo
 
 **Constitutional Crisis**
 
+**Totalitarianism**
+
+**Jingoism and Propaganda**
+
+# New Party Policies
+
 # Casus Belli
 
-# Slavery
+# Slavery Changes
 
-# Reforms
+# New Reforms
 
 # Colonization and Colony Organization
 **The Congo Conference**
