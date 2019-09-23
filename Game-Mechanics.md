@@ -1,0 +1,14 @@
+The [Victoria 2 manual](https://steamcdn-a.akamaihd.net/steam/apps/42960/manuals/Victoria2_onlinemanual_English_USA.pdf?t=1568016704) is quite outdated. This is not meant to replace it, nor it is meant to be an exhaustive list of the game mechanics. This page is meant to explain new mechanics introduced in HPM and changes to existing vanilla or inherited NNM mechanics, in no particular order. **This page is under construction**.
+***
+# The Debt System
+
+In Victoria 2, the AI is quite reluctant to save money. Unless the country is making a ton of profit, the AI spends all its money, frequently going into debt. This isn't generally a problem, as countries accruing debt is nothing new, but a bug in the game means that if there's an event that takes money from them and they have not enough money to cover that expense, they immediately go bankrupt, which comes with dire consequences. You can deal with that by simply making the AI avoid taking options that take money if they do not have that amount, but due to the aforementioned propensity to avoid saving money, they end up being excluded of a _lot_ of things, often important things like building the Suez Canal.
+
+HPM's debt system fixes that problem. Every time the AI needs to spend money, it contracts a "debt" **_if_** they do not have enough money to pay it upfront. This debt is paid automatically by the AI as it earns money, in installments, and there is no interest applied to it. The debt system also applies to goods, so the AI can owe things such as artillery or steam convoys.
+
+Since I try to avoid giving the AI an advantage over the player, the debt system is also available for the player. Decisions or event options that require the player's money will show, in **_red_**, a message saying **"Pay or owe _n_ £"**. 
+
+
+If the player has the money, the game will take as much as necessary and the amount will be shown in the tooltip. If the player doesn't have the money, no amount will be shown in the tooltip and the player will enter the debt system. With the goal of reducing event spam, payments made by the player will be processed by the AI, **_automatically and without warning_**, as money becomes available. From the player's perspective, their savings will vanish little by little until the debt is paid. **Keep that in mind when incurring debt**.
+
+# Treaty Ports
