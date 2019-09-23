@@ -27,6 +27,10 @@ If the player has the money, the game will take as much as necessary and the amo
 
 # Casus Belli
 
+# Slavery
+
+# Reforms
+
 # Colonization and Colony Organization
 **The Congo Conference**
 
