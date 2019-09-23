@@ -45,3 +45,7 @@ If the player has the money, the game will take as much as necessary and the amo
 # Pop Manipulation
 
 # Economy and RGO Changes
+
+# Bankruptcy and Seizing the Canals
+
+# Monuments and their destruction
