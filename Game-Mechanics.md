@@ -8,7 +8,9 @@ HPM's debt system fixes that problem. Every time the AI needs to spend money, it
 
 Since I try to avoid giving the AI an exclusive advantage, the debt system is also available for the player. Decisions or event options that require the player's money will show, in **_red_**, a message saying **"Pay or owe _n_ £"**. 
 
-![Debt system example. If you see the read, you will owe something if you do not have enough money to pay it.](https://user-images.githubusercontent.com/10909718/65417658-d82e8280-ddfa-11e9-8689-1e33d79f3bd9.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/10909718/65417658-d82e8280-ddfa-11e9-8689-1e33d79f3bd9.png?raw=true" alt="Sublime's custom image"/>
+</p>
 
 If the player has the money, the game will take as much as necessary and the amount will be shown in the tooltip. If the player doesn't have the money, no amount will be shown in the tooltip and the player will enter the debt system. With the goal of reducing event spam, payments made by the player will be processed by the AI, **_automatically and without warning_**, as money becomes available. From the player's perspective, their savings will vanish little by little until the debt is paid. **Keep that in mind when incurring debt**.
 
