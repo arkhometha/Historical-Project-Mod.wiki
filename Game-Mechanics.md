@@ -15,6 +15,28 @@ Since I try to avoid giving the AI an exclusive advantage, the debt system is al
 If the player has the money, the game will take as much as necessary and the amount will be shown in the tooltip. If the player doesn't have the money, no amount will be shown in the tooltip and the player will enter the debt system. With the goal of reducing event spam, payments made by the player will be processed by the AI, **_automatically and without warning_**, as money becomes available. From the player's perspective, their savings will vanish little by little until the debt is paid. **Keep that in mind when incurring debt**.
 
 # Treaty Ports
+Treaty ports are provinces that can be taken using a special CB called _**"Punitive Expedition"**_. The CB is unlocked with an eponymous invention under "Naval Plans" that requires the country to **be at least a secondary power, have more than 250,000 pops, at least 25 military score and 20 ships**. Once invented, **to use the CB you need at least 10 ships and 10 military score, you cannot be disarmed and you need a province with a Naval Base**.
+
+Punitive expeditions are mainly won through battles and blockades. Once won, the loser will pay you reparations for 5 years based on their income, and _the winner can pick one of the available provinces_ of the loser, from a _predetermined_ list. _**The winner has 30 days to pick one eligible province.**_ The possible provinces that can be picked are:
+
+|     Qing    | Far East | Middle East and Arab Gulf |  Africa  |
+|:-----------:|:--------:|:-------------------------:|:--------:|
+|  Hong Kong  |   Cheju  |           Qeshm           |   Ifni   |
+|    Macao    | Tsushima |           Gwadar          | Zanzibar |
+|   Shanghai  |   Sado   |          Socotra          |          |
+|   Qingdao   |          |                           |          |
+|    Lushun   |          |                           |          |
+|    Weihai   |          |                           |          |
+|   Jiaxing   |          |                           |          |
+|    Taibei   |          |                           |          |
+|    Tainan   |          |                           |          |
+|    Hainan   |          |                           |          |
+| Kwangchowan |          |                           |          |
+|    Ningbo   |          |                           |          |
+
+The CB can **only** be used against **uncivilized** nations. If they lose all eligible provinces before you choose one, you will get only the monetary reparations.
+
+**Note: Do not wage two Punitive Expeditions wars against two different countries at the same time. If you peace out, you will be able to pick a treaty port of only one of the two countries.**
 
 # Commissioning Warships
 
@@ -55,3 +77,5 @@ If the player has the money, the game will take as much as necessary and the amo
 # Monuments and their destruction
 
 # Rebels
+
+# Restrictions to Conquer States based on population
