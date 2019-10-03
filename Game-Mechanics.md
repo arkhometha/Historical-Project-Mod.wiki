@@ -3,17 +3,17 @@ The [Victoria 2 manual](https://steamcdn-a.akamaihd.net/steam/apps/42960/manuals
 # 1. Mod Options
 
 <div style="float:right;margin:0 0 1em 1em;">
-<img src="https://user-images.githubusercontent.com/10909718/66112362-fc444d80-e5ca-11e9-9afa-2ca5e859f0cb.png" align="right" width="344"/>
+<img src="https://user-images.githubusercontent.com/10909718/66112362-fc444d80-e5ca-11e9-9afa-2ca5e859f0cb.png" alt = "Options Decision" align="right" width="344"/>
 
 A few possibilities were excluded from HPM as they were decided to be too outlandish to be considered a realistic outcome. While I do try to take into consideration plausible alternate outcomes, some stuff that was made in the past doesn't necessarily fall in the "plausible" category for me. Everyone has a different opinion of what is "plausible" though, and player choice important, so the simple stuff in this category, among other rule tweaks, were grouped under the "Options" decision that is active until 1837 rolls in.
 
 <div style="float:right;margin:0 0 1em 1em;">
-<img src="https://user-images.githubusercontent.com/10909718/66112553-63fa9880-e5cb-11e9-93db-f9f7e79b7f63.png" align="left" width="107"/>
+<img src="https://user-images.githubusercontent.com/10909718/66112553-63fa9880-e5cb-11e9-93db-f9f7e79b7f63.png" alt = "Options Decision Image" align="left" width="107"/>
 
 Once you take the _"Show Options Decisions"_ decision, a slew of other options will show up lower in your decisions tab. For ease of reading, **they are all marked with the same image (the light bulb image to the left)** and start with the "Option:" line. You can take any number of them but be aware _you cannot reverse your choices_ - so to reset your options, you need to start a new game (or do some creative save editing, which is outside the scope of this wiki). 
 
 <div style="float:right;margin:0 0 1em 1em;">
-<img src="https://user-images.githubusercontent.com/10909718/66112888-f733ce00-e5cb-11e9-8e52-53b933530348.png" align="right" width="244"/>
+<img src="https://user-images.githubusercontent.com/10909718/66112888-f733ce00-e5cb-11e9-8e52-53b933530348.png" alt = "Examples of Options Decision" align="right" width="244"/>
 
 Only _one_ player can pick options at a given time. So in a multiplayer game, it's important to decide on the person responsible to pick the optional rules. Once they take the decision to show the options, all other players will be unable to do it - until the player who took the decision close it using the _"Hide 'Options' Decisions"_ decision. That can be used to enforce a set of rules too - the player who picks the options that everyone agrees on can simply not use the aforementioned decision to "hide" the options. After 1836, all "option" related decisions disappear and the rules chosen will be the ones used in the game.
 
@@ -55,7 +55,7 @@ The Chinese treaty ports of Macao, Hong Kong and Kwangchowan can produce _Precio
 
 The possible provinces that can be picked as treaty ports are:
 
-| Qing Empire | Far East | Middle East and Arab Gulf |  Africa  |
+| Qing Empire | Far East | Central Asia and Arab Gulf|  Africa  |
 |:-----------:|:--------:|:-------------------------:|:--------:|
 |  Hong Kong  |   Cheju  |           Qeshm           |   Ifni   |
 |    Macao    | Tsushima |           Gwadar          | Zanzibar |
@@ -71,10 +71,18 @@ The possible provinces that can be picked as treaty ports are:
 |    Ningbo   |          |                           |          |
 
 
-
 **Note: Do not wage two Punitive Expeditions wars against two different countries at the same time. Because of the way the system works, there's a chance that when you peace out you will only be able to pick a single treaty port of one the two countries, instead of one from each.**
 
 ## 2.3. Monument Destruction
+
+<div style="float:right;margin:0 0 1em 1em;">
+<img src="https://user-images.githubusercontent.com/10909718/66124525-e93e7700-e5e4-11e9-9f04-5a2e3654656a.png" alt="Monument Destruction" align="right" width="344"/>
+
+Two "monuments" exist in the mod - the palace of Westminster, represented by the Big Ben, and the Eiffel Tower. There are others (such as the statue of Liberty) but what makes these "special" is the fact that they have sprites in the game and thus are clearly visible. These two monuments are built (or renovated), appear in the map and the player has the choice of destroying them. The decision shows up when you control the appropriate provinces (Paris/London) during a war and you have an authoritarian government (any dictatorship).
+
+To take the decision, among other requirements, there are certain techs and having a unit in the province with the monument. The result is a good amount of infamy for the one who takes the decision, but the country that loses the monument gets 25 War Exhaustion, loses 10% of their prestige and get some militancy and consciousness.
+
+In the future these decisions may be expanded to other monuments. If they are, this section will be updated.
 
 ## 2.4. Warship Commissions
 
@@ -83,6 +91,11 @@ The possible provinces that can be picked as treaty ports are:
 ## 2.6. Vassal Payments
 
 # Coring System
+
+# Buildings
+* Time to build
+* Battle damage
+* Disrepair
 
 # Government Changes
 **Theocracies**
@@ -98,6 +111,10 @@ The possible provinces that can be picked as treaty ports are:
 * Trade Policy
 
 * Border Policy
+
+* Two Party System
+
+* Small (literate) country bonus
 
 # New Party Policies
 
