@@ -43,7 +43,7 @@ If the player has the money, the game will take as much as necessary and the amo
 </div>
 
 
-Treaty ports are provinces that can be taken using a special CB called _**"Punitive Expedition"**_. The CB is unlocked with an eponymous invention under "Naval Plans" that requires the country to **be at least a secondary power, have more than 250,000 pops, at least 25 military score and 20 ships**. Once invented, **to use the CB you need at least 10 ships and 10 military score, you cannot be disarmed and you need a province with a naval base**.
+Treaty ports are provinces that can be taken using a special CB called _**"Punitive Expedition"**_. The CB is unlocked with an eponymous invention under "Naval Plans" that requires the country to **be at least a secondary power, have more than 250,000 pops, at least 25 military score and 20 ships**. To use the CB once you have the necessary invention, the country will need **at least 10 ships and 10 military score, cannot be disarmed and needs a province with a naval base**.
 
 Punitive expeditions are mainly won through battles and blockades. Once won, the loser will pay you reparations for 5 years based on their income, and _the winner can pick one of the available provinces_ of the loser, from a _predetermined_ list. _**The winner has 30 days to pick one eligible province.**_ The CB can **only** be used against **uncivilized** nations. If they lose all eligible provinces before you choose one, you will only get monetary reparations. **Picking a province is done through decisions.** The decisions tab will show all eligible provinces as decisions and once you choose one, you will get the province and all the other options will disappear.
 
