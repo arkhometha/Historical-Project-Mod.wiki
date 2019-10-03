@@ -1,3 +1,7 @@
+# HPM Wiki
+
+## [Game Mechanics](https://github.com/arkhometha/Historical-Project-Mod/wiki/Game-Mechanics)
+
 * [1. Mod Options](https://github.com/arkhometha/Historical-Project-Mod/wiki/Game-Mechanics#1-mod-options)
 * [2. New Mechanics](https://github.com/arkhometha/Historical-Project-Mod/wiki/Game-Mechanics#2-new-mechanics)
    * [2.1 The Debt System](https://github.com/arkhometha/Historical-Project-Mod/wiki/Game-Mechanics#21-the-debt-system)
