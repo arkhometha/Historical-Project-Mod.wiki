@@ -78,7 +78,7 @@ The possible provinces that can be picked as treaty ports are:
 <div style="float:right;margin:0 0 1em 1em;">
 <img src="https://user-images.githubusercontent.com/10909718/66124525-e93e7700-e5e4-11e9-9f04-5a2e3654656a.png" alt="Monument Destruction" align="right" width="344"/>
 
-Two "monuments" exist in the mod - the palace of Westminster, represented by the Big Ben, and the Eiffel Tower. There are others (such as the statue of Liberty) but what makes these "special" is the fact that they have sprites in the game and thus are clearly visible. These two monuments are built (or renovated), appear in the map and the player has the choice of destroying them. The decision shows up when you control the appropriate provinces (Paris/London) during a war and you have an authoritarian government (any dictatorship).
+Two "monuments" exist in the mod - the palace of Westminster, represented by the Big Ben, and the Eiffel Tower. There are others (such as the statue of Liberty) but what makes these "special" is the fact that they have sprites in the game and thus are clearly visible. These two monuments are built (or renovated), appear in the map and the player has the choice of destroying them. The decision shows up when you control the appropriate provinces (Paris/London) during a war and you have an authoritarian government (any dictatorship or absolute monarchy).
 
 To take the decision, among other requirements, there are certain techs and having a unit in the province with the monument. The result is a good amount of infamy for the one who takes the decision, but the country that loses the monument gets 25 War Exhaustion, loses 10% of their prestige and get some militancy and consciousness.
 
