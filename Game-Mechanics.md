@@ -108,6 +108,8 @@ In the future these decisions may be expanded to other monuments. If they are, t
 
 * Fascists and losing accepted cultures
 
+* Native Assimilation
+
 * Trade Policy
 
 * Border Policy
