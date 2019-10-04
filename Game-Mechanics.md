@@ -43,7 +43,7 @@ If the player has the money, the game will take as much as necessary and the amo
 </div>
 
 
-Treaty ports are provinces that can be taken using a special CB called _**"Punitive Expedition"**_. The CB is unlocked with an eponymous invention under "Naval Plans" that requires the country to **be at least a secondary power, have more than 250,000 pops, at least 25 military score and 20 ships**. To use the CB once you have the necessary invention, the country will need **at least 10 ships and 10 military score, cannot be disarmed and needs a province with a naval base**.
+Treaty ports are provinces that can be taken using a special CB called _**"Punitive Expedition"**_. The CB is unlocked after researching **_"Naval Plans"_** and to use it the country needs to **be at least a secondary power, have more than 250,000 pops, at least 25 military score and 20 ships**. The country doing the expedition cannot be disarmed and needs a province with a naval base.
 
 Punitive expeditions are mainly won through battles and blockades. Once won, the loser will pay you reparations for 5 years based on their income, and _the winner can pick one of the available provinces_ of the loser, from a _predetermined_ list. _**The winner has 30 days to pick one eligible province.**_ The CB can **only** be used against **uncivilized** nations. If they lose all eligible provinces before you choose one, you will only get monetary reparations. **Picking a province is done through decisions.** The decisions tab will show all eligible provinces as decisions and once you choose one, you will get the province and all the other options will disappear.
 
@@ -51,7 +51,7 @@ Punitive expeditions are mainly won through battles and blockades. Once won, the
 <div style="float:right;margin:0 0 1em 1em;">
 <img src="https://user-images.githubusercontent.com/10909718/66046126-60acd180-e525-11e9-8454-5d7204246fd4.png" alt="Punitive Expedition CB" align="left" width="344"/>
 
-The Chinese treaty ports of Macao, Hong Kong and Kwangchowan can produce _Precious Goods_ after they are conquered by a foreign power. This is meant to represent the very lucrative trade with mainland China that these ports enabled. These will revert to normal RGO's if they are owned by China again. Kwangchowan RGO will change only if Hong Kong's RGO is not "precious goods" and vice-versa for Hong Kong - they are meant to represent different entry points for commerce in the densely populated region of south China, but the first open port is the most profitable one. Treaty ports have an event to change RGO to one chosen by the conqueror. The options are usually cash-crops in line with what's produced in the region, taking into consideration the climate.
+The Chinese treaty ports of Macao, Hong Kong and Kwangchowan can produce _Precious Goods_ after they are conquered by a foreign power. This is meant to represent the very lucrative trade with mainland China that these ports enabled. These will revert to normal RGO's if they are owned by China again. Kwangchowan RGO will change only if Hong Kong's RGO is not "precious goods" and vice-versa for Hong Kong - they are meant to represent different entry points for commerce in the densely populated region of south China, but the first open port is the most profitable one. Treaty ports have an event to change RGO to one chosen by the conqueror, but only if they do not already change to Precious Goods. The options are usually cash-crops in line with what's produced in the region, taking into consideration the climate.
 
 The possible provinces that can be picked as treaty ports are:
 
@@ -117,6 +117,8 @@ In the future these decisions may be expanded to other monuments. If they are, t
 * Two Party System
 
 * Small (literate) country bonus
+
+* Pearl Hunting
 
 # New Party Policies
 
