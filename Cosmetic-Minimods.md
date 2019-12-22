@@ -1,8 +1,8 @@
 _Images speak louder than words._
 
-You can always assume the map/flag overlay minimods are compatible with the latest HPM version. Square Frame mods are compatible with map mods, so you can use both together. None of these should change your checksum, except for the Country Colors minimod and AFP.
+You can always assume the map/flag overlay minimods are compatible with the latest HPM version. Unless the text besides compatibility says a specific version. Then they will be compatible only with that version. Square Frame mods are compatible with map mods, so you can use both together. None of these should change your checksum, except for the Country Colors minimod and AFP.
 
-"Fixed" versions are updates I made to, well, fix stuff. I'm not the creator of these mods, nor a regular maintainer, so don't expect updates for these.
+"Fixed" versions are updates I made to, well, fix stuff. I'm not the creator of these mods, nor a regular maintainer, so don't expect updates for these. I do aim to keep them compatible with current versions, but no promises.
 
 ## Big Square Frame
 <div style="float:right;margin:0 0 1em 1em;"><img align="right" src="https://i.postimg.cc/gkqYBH08/Big-Square-Frame.png"></div>
@@ -20,8 +20,8 @@ Big Square Frames is a mod with a simple objective: make the round frames from V
 
 * **Version:** V3 (HPM Fixed)
 * **Author:** Anon
-* **Compatibility:** Any Version
-* [Download](https://mega.nz/#!7MJyGYKI!64Zi3dCDxVfPJTyvbtaXtSlWmwu5Z1z4ViGdyI74Nuk)
+* **Compatibility:** v0.4.6
+* [Download](https://mega.nz/#!qcQCSKgA!W53AN33EEduF-4soMSpdwlwkicYgI6yIO6v9MuiZZmE)
 * [Gallery](https://postimg.cc/gallery/v4c5dbp6/)
 
 Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner shading which perhaps lets you see the flag in better detail (and a few positioning fixes and fixes to the production tab flags). I also fixed glitches that the mod inherited from Big Square Frames, such as province view overlap and other graphical artefacts.
