@@ -68,7 +68,7 @@ It also changes some fonts, by the way.
 
 * **Version:** 1.08 (HPM Fixed)
 * **Author:** RenatoDS, HPM version by several people
-* **Compatibility:** v0.4.5
+* **Compatibility:** Any version.
 * [Download](https://mega.nz/#!edo0zaoI!h7OBbj66EbM_mh1rydgIu3BiCo-6ntVa5AzMSn8h6Rg)
 * [Gallery](https://postimg.cc/gallery/1wogs8qgq/)
 
