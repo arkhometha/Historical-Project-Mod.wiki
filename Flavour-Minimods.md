@@ -15,7 +15,7 @@ _Accuracy and literacy of pops not guaranteed to be on par with latest HPM versi
 
 * **Version:** V2
 * **Author:** GSGALTHIST
-* **Compatibility:** v0.4.5
+* **Compatibility:** v0.4.6 (needs testing!)
 * [Pastebin](https://pastebin.com/Hs1pxL3a)
 
 From the pastebin:
