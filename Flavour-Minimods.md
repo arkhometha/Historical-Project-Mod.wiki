@@ -3,7 +3,7 @@
 
 * **Version:** V9
 * **Author:** HPM/Anons/french minimodguy
-* **Compatibility:** v0.4.5
+* **Compatibility:** v0.4.6 (needs testing!)
 * [Download](https://mega.nz/#!ed4w1YiR!llNyfbUGe87wN7dHiY26kUl9QVeIChMDu6gwpI_0xVo)
 
 Started by me and improved by another anon and fixed by me again, this mod divides British culture in Scottish, Welsh, English and Anglo-Irish. It also adds a Montenegrin and Faroese cultures as well as dividing Swiss cultures in Swiss French, Swiss German and Swiss Italian.
