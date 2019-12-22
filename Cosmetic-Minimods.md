@@ -9,7 +9,7 @@ You can always assume the map/flag overlay minimods are compatible with the late
 
 * **Version:** V9
 * **Author:** Anon
-* **Compatibility:** Any Version
+* **Compatibility:** Any version
 * [Download](http://www.mediafire.com/download/yke5hqiakv9fmn4/)
 * [Gallery](https://postimg.cc/gallery/1i6a4n8w0/)
 
@@ -31,7 +31,7 @@ Square Shaded Flag Frames is pretty similar to the mod above, with a cleaner sha
 
 * **Version:** V3 (HPM Fixed)
 * **Author:** Anon
-* **Compatibility:** Any Version
+* **Compatibility:** Any version
 * [Download](https://mega.nz/#!XVYTwAKS!uYHtEbUElYtZZfGCNaoQOowGoWnr8GmKX6s8X8CDFQc)
 * [Gallery](https://postimg.cc/gallery/30tfs8j96/)
 
@@ -49,7 +49,7 @@ Map mods usually replace the overlay of the map, removing that "folded paper" st
 
 * **Version:** ? (HPM Fixed)
 * **Author:** Anon
-* **Compatibility:** Any Version
+* **Compatibility:** Any version
 * [Download](https://mega.nz/#!DJJ1jYBZ!mS-CG8mV5DfcNOS3YOEN0rXdLNdZDxenf7NWjYLzVlw)
 * [Gallery](https://postimg.cc/gallery/jxavoz96/)
 
@@ -68,7 +68,7 @@ It also changes some fonts, by the way.
 
 * **Version:** 1.08 (HPM Fixed)
 * **Author:** RenatoDS, HPM version by several people
-* **Compatibility:** Any version.
+* **Compatibility:** Any version
 * [Download](https://mega.nz/#!edo0zaoI!h7OBbj66EbM_mh1rydgIu3BiCo-6ntVa5AzMSn8h6Rg)
 * [Gallery](https://postimg.cc/gallery/1wogs8qgq/)
 
@@ -107,7 +107,7 @@ _This mod will change your checksum._
 
 * **Version:** v0.4 (.mod file fix)
 * **Author:** INHPM
-* **Compatibility:** Any Version
+* **Compatibility:** Any version
 * [Download](https://mega.nz/#!qEgHVKpA!GZFR5oqklujeOjy-XFCrRdJ3wGsBLX46olugvnjeanM)
 * [Pastebin](https://pastebin.com/0HnVShRu)
 
@@ -129,7 +129,7 @@ _Do not download this mod using the pastebin link, it's outdated._
 
 * **Version:** V10
 * **Author:** AFPG
-* **Compatibility:** Any Version
+* **Compatibility:** Any version
 * [Pastebin and download](https://pastebin.com/PRQH8vcV)
 
 Most of the flags in the AFP are already in HPM, with the exception of a few. Still, it's a tremendous work of love and, if you want to check them all out, it doesn't hurt to go to his pastebin.
