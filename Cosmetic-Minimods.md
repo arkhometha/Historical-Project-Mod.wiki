@@ -127,7 +127,7 @@ _Do not download this mod using the pastebin link, it's outdated._
 ## Alternative Flag Pack (AFP)
 ![That's a lot of flags.](http://i.imgur.com/abrtVhc.png)
 
-* **Version:** V10
+* **Version:** V11.1
 * **Author:** AFPG
 * **Compatibility:** Any version
 * [Pastebin and download](https://pastebin.com/PRQH8vcV)
